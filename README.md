@@ -160,7 +160,6 @@ I’m happy to talk about search, data, AI, and collaborations that connect them
 <details>
 <summary><strong>2027 internship availability</strong></summary>
 
-- **11 January–8 May 2027:** part-time, at least three days per week.
 - **9 May–31 July 2027:** full-time.
 
 </details>
