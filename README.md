@@ -7,9 +7,9 @@ FORM: Computer-science monograph, candidate 7, seed e2c7aee5. User delegated dir
 FINISH: unreviewed and undocumented is unfinished; this build ends with the finish review, the verdict, DESIGN.md, and every shipping raster carrying its provenance
 -->
 
-**I'm Zi Chao. I build search, data infrastructure, and AI systems.**
+**I'm Zi Chao.**
 
-Year 2 Computer Science at the **National University of Singapore**, with a second major in Mathematics and the **ASEAN Undergraduate Scholarship**. Currently a **Data Engineer Intern at Theme International Trading** in Singapore.
+Year 2 Computer Science at the **National University of Singapore**, with a second major in Mathematics. I received **ASEAN Undergraduate Scholarship**. Currently a **Data Engineer Intern at Theme International Trading** in Singapore.
 
 I’m interested in the work between a promising idea and a dependable system: retrieval, data quality, explicit contracts, and the details that survive real use.
 
