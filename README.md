@@ -9,9 +9,7 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
 
 **I'm Zi Chao.**
 
-Year 2 Computer Science at the **National University of Singapore**, with a second major in Mathematics. I received **ASEAN Undergraduate Scholarship**. Currently a **Data Engineer Intern at Theme International Trading** in Singapore.
-
-I’m interested in the work between a promising idea and a dependable system: retrieval, data quality, explicit contracts, and the details that survive real use.
+Year 2 Computer Science at the **National University of Singapore**, with a second major in Mathematics. I received **ASEAN Undergraduate Scholarship**.
 
 <p>
   <a href="https://limzichao.com"><strong>Explore my portfolio</strong></a>
@@ -23,64 +21,8 @@ I’m interested in the work between a promising idea and a dependable system: r
   <a href="https://github.com/lzc-nus">NUS work</a>
 </p>
 
-## Selected Projects
-
-### 1. [Shopping Copilot](https://github.com/i-anything/TTSC)
-
-**5th place · TikTok TechJam 2026 · Team lead**
-
-50,000 products. At most ten conversational turns. An entirely CPU-based search agent, with no hosted models or runtime API calls.
-
-
-I led a five-person team, designed and implemented the hybrid retrieval architecture, and presented the system at TikTok Singapore. Lexical and semantic search combine through reciprocal-rank fusion; route gating and structured-evidence reranking refine the results.
-
-**Python · SQL · SQLite FTS5 · ONNX Runtime**<br>
-[Source & technical documentation](https://github.com/i-anything/TTSC)
-
-<details>
-<summary><strong>Engineering notes & evaluation context</strong></summary>
-
-- **My contribution:** retrieval architecture and implementation, coordination across retrieval, dialogue, evaluation, and preprocessing, and the final presentation.
-- **Design:** deterministic response paths and a frozen product catalog.
-- **Retrieval:** SQLite FTS5 / BM25 lexical search and BGE-small INT8 ONNX semantic search combine through reciprocal-rank fusion, with route gating and structured-evidence reranking.
-- **Recorded public-evaluation result:** 1.000 Hit Rate@10 across 200 official public-evaluation sessions.
-- **Recorded response latency:** 44.43 ms p95 on the development machine.
-
-These are development-set results recorded in the original profile, not production guarantees. Hardware, workload, and evaluation distribution affect performance. The team implementation began from a competition-kit fork.
-
-</details>
-
-### 2. [Plutus](https://github.com/lzc-nus/Plutus)
-
-**Financial software · NUS Orbital, Apollo level**
-
-A deployed financial workspace connecting assets, liabilities, cash flow, and planning. Protected user-data APIs, validated transaction workflows, and typed frontend/backend contracts support the experience.
-
-**Next.js · TypeScript · FastAPI · PostgreSQL · Docker**<br>
-[Explore the source](https://github.com/lzc-nus/Plutus)
-
-### 3. [Ideas in Motion](https://limzichao.com)
-
-**This work, in another dimension**
-
-My interactive portfolio: two visual worlds, procedural Three.js scenes, scroll choreography, and accessible project case studies.
-
-**React · TypeScript · Three.js · GSAP**<br>
-[Enter the portfolio](https://limzichao.com)
-
-### 4. [Green Chonk](https://github.com/lzc-nus/ip)
-
-**A task companion, built to remember**
-
-A JavaFX application for todos, deadlines, and events, with persistent storage, date-aware scheduling, a command-line fallback, and regression tests. Developed from the NUS Software Engineering course starter.
-
-**Java · JavaFX · Gradle · JUnit**<br>
-[Explore the source](https://github.com/lzc-nus/ip) · [User guide](https://lzc-nus.github.io/ip/)
-
-## Behind the systems
-
 **Data Engineer Intern — Theme International Trading**<br>
-July 2026–present · Singapore
+July 2026–Jan 2027 · Singapore
 
 I work on Python/SQL infrastructure connecting market information and governed PostgreSQL datasets to analyst and AI-agent workflows.
 
@@ -136,18 +78,6 @@ Coursework includes Data Structures & Algorithms, Software Engineering, Database
 | Data | ETL / ELT, API ingestion, validation, lineage, replayability, PostgreSQL, Azure, Pandas, NumPy |
 | AI systems | Agents, MCP, RAG, semantic chunking, persistent memory |
 | Applications | FastAPI, REST APIs, React / Next.js, Docker, Git, testing & debugging |
-
-</details>
-
-<details>
-<summary><strong>Early experiments, still online</strong></summary>
-
-Back when I still coded by hand 🥲
-
-- [Peacock](https://peacock.limzichao.com/) — make a meme.
-- [Viridian](https://viridian.limzichao.com/) — turn painting clues into art.
-- [Rose](https://rose.limzichao.com/) — explore stock reports.
-- [Chef Hachi](https://hachi.limzichao.com/) — cook with what you have.
 
 </details>
 
